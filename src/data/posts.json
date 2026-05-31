@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "title": "Sight-seeing",
+    "content": [
+    "The Backwaters: Alappuzha,Kumarakom",
+    "Hill Stations: Munnar,Thekkady,Wayanad",
+    "Beaches: Varkala,Kovalam",
+    "Culture: Fort Kochi"
+    ],
+"category": "Places"},
+  {
+    "id": 2,
+    "title": "Popular Food",
+    "content": ["Ela Sadya",
+    "Puttu and Kadala",
+    "Karimeen Polichathu",
+    "Beef Fry"
+  ],
+    "category": "Food"},
+  {
+    "id": 3,
+    "title": "Adventure",
+    "content": ["Canoeing & Kayaking",
+    "Wildlife Safaris",
+"Traditional Performances",
+"Trekking & Bamboo Rafting"
+],
+    
+    "category": "Activities"
+  },
+  {
+    "id": 4,
+    "title": "Souvenirs",
+    "content":[ "Spices", "Kasavu Sarees","Handicrafts","Local Snacks"
+],
+    "category": "Shopping"
+  }
+]
