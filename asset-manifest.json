@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-blog-ui/static/css/main.7e19d02a.css",
+    "main.js": "/react-blog-ui/static/js/main.25ca9a62.js",
+    "index.html": "/react-blog-ui/index.html",
+    "main.7e19d02a.css.map": "/react-blog-ui/static/css/main.7e19d02a.css.map",
+    "main.25ca9a62.js.map": "/react-blog-ui/static/js/main.25ca9a62.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7e19d02a.css",
+    "static/js/main.25ca9a62.js"
+  ]
+}
